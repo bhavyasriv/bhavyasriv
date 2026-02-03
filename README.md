@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Bayana Bhavya Sri Vasundhara 👋
 
-<!--
-**bhavyasriv/bhavyasriv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧬 About Me
+- 🎓 I'm currently focused on **Bioinformatics** and **Biotechnology**.
+- 💻 Aspiring **Web Developer** with a focus on creating tools for scientific research.
+- 🐍 I love working with **Python** for data analysis and project development.
+- 🧶 Fun fact: When I'm not coding or in the lab, I'm probably **crocheting**!
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- **Languages:** Python, 
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Current Goals
+-  Preparing for the **GATE 2027** exam.
+-  Mastering AI tools for **Drug Discovery**.
+-  Building a portfolio of web-based biotech applications.
